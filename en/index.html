@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>L'Usine Canard · Jordan Septier's video game studio</title>
+  <meta name="description" content="Jordan Septier's video game studio in Troyes: Dashing Krew on Steam, Busting Monsters in VR, MUVE for kids, and games made to order.">
+  <meta name="theme-color" content="#141414">
+  <link rel="canonical" href="https://lusinecanard.fr/en/">
+  <link rel="alternate" hreflang="fr" href="https://lusinecanard.fr/">
+  <link rel="alternate" hreflang="en" href="https://lusinecanard.fr/en/">
+  <link rel="alternate" hreflang="x-default" href="https://lusinecanard.fr/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="L'Usine Canard">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:title" content="L'Usine Canard · Jordan Septier's video game studio">
+  <meta property="og:description" content="Jordan Septier's video game studio in Troyes: Dashing Krew on Steam, Busting Monsters in VR, MUVE for kids, and games made to order.">
+  <meta property="og:url" content="https://lusinecanard.fr/en/">
+  <meta property="og:image" content="https://lusinecanard.fr/img/og/index.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://lusinecanard.fr/#studio","name":"L'Usine Canard","url":"https://lusinecanard.fr/","logo":"https://lusinecanard.fr/img/favicon.png","founder":{"@type":"Person","name":"Jordan Septier","url":"https://lusinecanard.fr/","sameAs":["https://www.linkedin.com/in/jordan-septier-b2b409335/"]},"address":{"@type":"PostalAddress","addressLocality":"Troyes","addressCountry":"FR"},"sameAs":["https://www.linkedin.com/in/jordan-septier-b2b409335/","https://store.steampowered.com/app/4908140/Dashing_Krew/"]},{"@type":"WebSite","name":"L'Usine Canard","url":"https://lusinecanard.fr/en/","inLanguage":"en","description":"Jordan Septier's video game studio in Troyes: Dashing Krew on Steam, Busting Monsters in VR, MUVE for kids, and games made to order.","publisher":{"@id":"https://lusinecanard.fr/#studio"}}]}</script>
+  <link rel="icon" href="../img/favicon.ico">
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+  <script>(function(d){var r=d.documentElement,p={};r.classList.add('js');try{p=JSON.parse(localStorage.getItem('uc-a11y'))||{}}catch(e){}if(p.motion==='off')r.classList.add('a11y-still');if(p.contrast==='high')r.classList.add('a11y-contrast');if(p.text>1)r.classList.add('a11y-text-'+p.text);if(p.dys)r.classList.add('a11y-dys');if(p.spacing)r.classList.add('a11y-spacing')})(document);</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <canvas class="tiles" aria-hidden="true" data-tiles></canvas>
+  <a class="skip" href="#contenu">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="#haut" aria-label="L'Usine Canard, home">
+        <img src="../img/logo-usine-canard.png" alt="" width="62" height="32">
+        <span>L'Usine Canard</span>
+      </a>
+
+      <nav class="site-nav" id="menu" aria-label="Main navigation" data-nav>
+        <div class="nav-drop" data-drop>
+          <button class="nav-drop__btn" type="button" aria-expanded="false" aria-controls="menu-jeux">Games</button>
+          <div class="nav-drop__menu" id="menu-jeux">
+            <a href="#jeux">All games</a>
+            <hr>
+            <a href="busting-monsters.html">Busting Monsters</a>
+            <a href="dashing-krew.html">Dashing Krew</a>
+            <a href="muve.html">MUVE</a>
+            <hr>
+            <a href="xarius.html">Xarius</a>
+            <a href="crazy-cabs.html">Crazy Cabs</a>
+            <a href="tankerz.html">Tankerz</a>
+            <a href="ducky-tales.html">Ducky Tales</a>
+            <hr>
+            <a href="space-invader-3d.html">Space Invader 3D</a>
+            <a href="haw.html">HAW</a>
+            <a href="esf4kd60fps.html">ESF4KD60FPS</a>
+          </div>
+        </div>
+        <a href="#actu">News</a>
+        <a href="#commandes">Commissions</a>
+        <a href="#jordan">About me</a>
+        <a class="site-nav__cta" href="#contact">Contact</a>
+      </nav>
+
+      <a class="lang-link" href="../index.html" hreflang="fr" lang="fr" title="Version française">FR<span class="sr-only"> Version française</span></a>
+
+      <div class="a11y" data-a11y>
+        <button class="icon-btn" type="button" aria-expanded="false" aria-controls="a11y-panel" title="Accessibility" data-a11y-toggle>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.4" r="2.3" fill="currentColor" stroke="none"/><path d="M4.5 9.2l7.5 1.6 7.5-1.6M12 10.8v4M12 14.8l-3.6 6.4M12 14.8l3.6 6.4"/></svg>
+          <span class="sr-only">Accessibility</span>
+        </button>
+        <div class="a11y__panel" id="a11y-panel" role="group" aria-labelledby="a11y-title" hidden>
+          <p class="a11y__title" id="a11y-title">Accessibility</p>
+          <div class="a11y__set" role="group" aria-labelledby="a11y-lang">
+            <p class="a11y__name" id="a11y-lang">Language</p>
+            <div class="a11y__opts">
+              <a href="../index.html" hreflang="fr" lang="fr">Français</a>
+              <a href="index.html" hreflang="en" lang="en" aria-current="true">English</a>
+            </div>
+          </div>
+          <fieldset class="a11y__set">
+            <legend class="a11y__name">Animations</legend>
+            <div class="a11y__opts">
+              <label><input type="radio" name="a11y-motion" value="on"><span>Yes</span></label>
+              <label><input type="radio" name="a11y-motion" value="off"><span>No</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="a11y__set">
+            <legend class="a11y__name">Contrast</legend>
+            <div class="a11y__opts">
+              <label><input type="radio" name="a11y-contrast" value="normal"><span>Normal</span></label>
+              <label><input type="radio" name="a11y-contrast" value="high"><span>High</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="a11y__set">
+            <legend class="a11y__name">Text size</legend>
+            <div class="a11y__opts">
+              <label><input type="radio" name="a11y-text" value="1"><span><span aria-hidden="true">A</span><span class="sr-only">Normal</span></span></label>
+              <label><input type="radio" name="a11y-text" value="2"><span><span aria-hidden="true">A+</span><span class="sr-only">Large</span></span></label>
+              <label><input type="radio" name="a11y-text" value="3"><span><span aria-hidden="true">A++</span><span class="sr-only">Very large</span></span></label>
+            </div>
+          </fieldset>
+          <fieldset class="a11y__set">
+            <legend class="a11y__name">Dyslexia-friendly font</legend>
+            <div class="a11y__opts">
+              <label><input type="radio" name="a11y-dys" value="off"><span>No</span></label>
+              <label><input type="radio" name="a11y-dys" value="on"><span>Yes</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="a11y__set">
+            <legend class="a11y__name">Text spacing</legend>
+            <div class="a11y__opts">
+              <label><input type="radio" name="a11y-spacing" value="off"><span>Normal</span></label>
+              <label><input type="radio" name="a11y-spacing" value="on"><span>Wide</span></label>
+            </div>
+          </fieldset>
+          <button class="a11y__reset" type="button" data-a11y-reset>Reset everything</button>
+        </div>
+      </div>
+
+      <button class="icon-btn" type="button" aria-pressed="true" data-sound title="Tile sounds">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="cross" d="M16 9l6 6M22 9l-6 6"/></svg>
+        <span class="sr-only">Tile sounds</span>
+      </button>
+      <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="menu" data-nav-toggle>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <span class="sr-only">Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <section class="hero hero--full" id="haut">
+    <div class="stage" data-stage>
+      <video class="stage__src is-on" muted playsinline preload="auto" poster="../video/bm-trailer-poster.jpg" aria-label="Busting Monsters trailer" data-name="Busting Monsters" data-href="busting-monsters.html"><source src="../video/bm-trailer.mp4" type="video/mp4"></video>
+      <video class="stage__src" muted playsinline preload="metadata" poster="../video/dk-trailer-poster.jpg" aria-label="Dashing Krew trailer" data-name="Dashing Krew" data-href="dashing-krew.html"><source src="https://lusinecanard.fr/dashingkrew/video/dashing-krew-trailer.mp4" type="video/mp4"></video>
+      <video class="stage__src" muted playsinline preload="metadata" poster="../video/muve-hero-poster.webp" aria-label="MUVE's mini-games, played with the body" data-audio="0" data-name="MUVE" data-href="muve.html" data-more="See MUVE"><source src="../video/muve-hero.mp4" type="video/mp4"></video>
+      <canvas class="stage__fx" aria-hidden="true"></canvas>
+      <div class="stage__shade"></div>
+    </div>
+      <div class="wrap hero__inner">
+        <h1 class="hero__title">
+          <span class="line"><span>Games bursting</span></span>
+          <span class="line"><span>with colour,</span></span>
+          <span class="line"><span class="grad">made by hand.</span></span>
+        </h1>
+        <div class="hero__row">
+          <div class="rise">
+            <p class="hero__lead">L'Usine Canard is my video game studio, in Troyes. Games on Steam, in virtual reality, <strong>MUVE</strong>, a game that gets kids moving, and games made to order.</p>
+            <div class="actions">
+              <a class="btn btn--light" href="#jeux">See the games</a>
+              <a class="btn btn--line-light" href="#contact">Contact me</a>
+            </div>
+          </div>
+          <div class="player rise">
+            <div class="player__head">
+              <span class="player__name"><span data-stage-name>Busting Monsters</span></span>
+              <a class="player__link" data-stage-link href="busting-monsters.html">See the game</a>
+            </div>
+            <div class="player__row">
+              <button class="ctrl ctrl--play" type="button" aria-label="Pause" title="Pause" data-stage-play>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M8.5 5v14M15.5 5v14"/><path class="play" d="M7 4.5l12 7.5-12 7.5z"/></svg>
+              </button>
+              <div class="seek" data-stage-seek role="slider" tabindex="0" aria-label="Seek through the video" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <span class="seek__track"><i></i><b></b></span>
+              </div>
+              <button class="ctrl" type="button" aria-pressed="false" aria-label="Unmute" title="Unmute" data-stage-sound>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="cross" d="M16 9l6 6M22 9l-6 6"/></svg>
+              </button>
+              <button class="ctrl" type="button" aria-label="Fullscreen" title="Fullscreen" data-stage-full>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="jeux">
+      <div class="wrap">
+        <header class="head reveal">
+          <h2>The factory's games</h2>
+          <ul class="facts" aria-label="At a glance">
+            <li><b>10</b><span>games</span></li>
+            <li><b>1</b><span>on Steam</span></li>
+            <li><b>+</b><span>other projects, not shown</span></li>
+          </ul>
+        </header>
+        <div class="games-group">
+          <h3 class="games-group__title reveal">Most recent</h3>
+          <ul class="games games--new">
+          <li class="game reveal">
+            <a href="busting-monsters.html">
+              <div class="game__pic"><img src="../img/cards/busting-monsters.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h4>Busting Monsters</h4>
+              <p>A co-op tower defense game in virtual reality.</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="dashing-krew.html">
+              <div class="game__pic"><img src="../img/cards/dashing-krew.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h4>Dashing Krew</h4>
+              <p>Platforming and wacky UFOs. On Steam.</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="muve.html">
+              <div class="game__pic"><img src="../img/cards/muve.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h4>MUVE</h4>
+              <p>A motor skills game for kids, where the body is the controller. Co-founded with Théo Armaghan.</p>
+            </a>
+          </li>
+          </ul>
+        </div>
+        <div class="games-group">
+          <h3 class="games-group__title reveal">Small projects</h3>
+          <ul class="games games--small">
+          <li class="game reveal">
+            <a href="xarius.html">
+              <div class="game__pic"><img src="../img/cards/xarius.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h4>Xarius</h4>
+              <p>A space race with friends. 1st prize at the MMI Festival 2025.</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="crazy-cabs.html">
+              <div class="game__pic"><img src="../img/cards/crazy-cabs.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h4>Crazy Cabs</h4>
+              <p>Run over students with your taxis, your phone is the controller!</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="tankerz.html">
+              <div class="game__pic"><img src="../img/cards/tankerz.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h4>Tankerz</h4>
+              <p>An arcade game where you're a tank.</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="ducky-tales.html">
+              <div class="game__pic"><img src="../img/cards/ducky-tales.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h4>Ducky Tales</h4>
+              <p>The little rubber duck that started the factory.</p>
+            </a>
+          </li>
+          </ul>
+        </div>
+        <div class="games-group">
+          <h3 class="games-group__title reveal">The flops</h3>
+          <ul class="games games--flop">
+          <li class="game reveal">
+            <a href="space-invader-3d.html">
+              <div class="game__pic"><img src="../img/cards/space-invader-3d.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h4>Space Invader 3D</h4>
+              <p>Made in Python, without Pygame, on a homemade 3D engine.</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="haw.html">
+              <div class="game__pic"><img src="../img/cards/haw.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h4>HAW</h4>
+              <p>A war of household appliances where you have to push everyone off!</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="esf4kd60fps.html">
+              <div class="game__pic"><img src="../img/cards/esf4kd60fps.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h4>ESF4KD60FPS</h4>
+              <p>A snowball fight on an arcade cabinet!</p>
+            </a>
+          </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="open" id="actu">
+      <div class="wrap">
+        <header class="head reveal">
+          <h2>What's new at the factory?</h2>
+        </header>
+
+        <div class="news">
+          <article class="card card--big reveal">
+            <div class="card__media">
+              <button class="trailer" type="button" data-trailer data-src="../video/bm-trailer.mp4" aria-label="Play the Busting Monsters trailer">
+                <img src="../img/bm/news.webp" alt="" loading="lazy">
+                <span class="trailer__play" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="card__body">
+              <time datetime="2026-12">December 2026</time>
+              <h3>The Busting Monsters trailer is out</h3>
+              <p>A co-op tower defense game in virtual reality, with a headset on or in front of a PC. Coming soon!</p>
+              <a class="more" href="busting-monsters.html">See the game</a>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media"><img src="../img/muve/prix/pepite-laureats.jpg" alt="The winners of the Prix Pépite Champagne-Ardenne 2026, trophies in hand" loading="lazy"></div>
+            <div class="card__body">
+              <time datetime="2026-11">November 2026</time>
+              <h3>MUVE wins the Prix Pépite</h3>
+              <p>MUVE is one of the four winners of the Prix Pépite Champagne-Ardenne 2026. I was on stage on Baptiste's behalf to present the project.</p>
+              <a class="more" href="muve.html#prix">See MUVE</a>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media"><img src="../img/muve/prix/aube-palmares.jpg" alt="The winners of the Aube Entrepreneurs' Contest 2026 on stage" loading="lazy"></div>
+            <div class="card__body">
+              <time datetime="2026-10">October 2026</time>
+              <h3>MUVE among the winners of the Aube Entrepreneurs' Contest</h3>
+              <p>A Prix Starter for MUVE, at the contest run by Initiative Aube.</p>
+              <a class="more" href="muve.html#prix">See MUVE</a>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media"><img src="../img/dk/key-art.webp" alt="Dashing Krew, its logo and its crew of aliens on the Moon" loading="lazy"></div>
+            <div class="card__body">
+              <time datetime="2026-09-18">September 18, 2026</time>
+              <h3>Dashing Krew is out on Steam</h3>
+              <p>After more than two years of work, my first game on Steam: a little alien heading home, from UFO to UFO.</p>
+              <a class="more" href="dashing-krew.html">See the game</a>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media"><img src="../img/mmi/groupe.webp" alt="Me in a duck shirt and bucket hat, with the Xarius team and rubber ducks, at the MMI Festival 2025" loading="lazy"></div>
+            <div class="card__body">
+              <time datetime="2025-06-04">June 4, 2025</time>
+              <h3>1st prize at the MMI Festival 2025</h3>
+              <p>First prize in Interactive Multimedia with Xarius, collected in a duck shirt, duck bucket hat and Crocs. And thanks to that, the MMI Festival 2026 came to Troyes.</p>
+              <a class="more" href="xarius.html">See the game</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="commandes">
+      <div class="wrap">
+        <header class="head reveal">
+          <h2>The factory takes commissions</h2>
+          <p class="lead">Got a game idea, a message to get across or a trade show to liven up? I design and develop custom games, from A to Z, at a price that stays reasonable.</p>
+        </header>
+
+        <ul class="services reveal">
+          <li>
+            <h3>Custom games</h3>
+            <p>From idea to published game, I handle everything: game design, code, 3D, sound. With Unity, for PC, Android, the browser or virtual reality.</p>
+          </li>
+          <li>
+            <h3>Prototypes &amp; game design</h3>
+            <p>An idea to test fast? I build a playable prototype, look for the mechanics that work, and we improve it together.</p>
+          </li>
+          <li>
+            <h3>Serious games &amp; advergames</h3>
+            <p>Training, raising awareness, promoting a brand: a game sticks better than a brochure.</p>
+          </li>
+          <li>
+            <h3>Interactive experiences</h3>
+            <p>Phones as controllers, a camera that reads your moves, a cabinet for an event: anything beyond the usual screen.</p>
+          </li>
+        </ul>
+
+        <div class="order window reveal">
+          <p>Based in Troyes, on site or remote. Got a project in mind? Tell me about it, replying costs nothing.</p>
+          <a class="btn" href="#contact">Contact me</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--vivid" id="jordan">
+      <div class="wrap about">
+        <figure class="about__photo reveal">
+          <img src="../img/jordan.webp" alt="Me on stage, mic in hand" width="463" height="463" loading="lazy">
+        </figure>
+        <div class="about__text reveal">
+          <h2>Hi, I'm Jordan, and I'm the guy behind L'Usine Canard!</h2>
+          <p>I've been making video games since I was 14. I created L'Usine Canard to release my games for real, with help from the Technopole de Troyes: Ducky Tales on Android, Dashing Krew on Steam, Busting Monsters in VR. I'm self-employed, a student at the IUT de Troyes, and I co-founded <a href="muve.html">MUVE</a> with Théo Armaghan, where I'm lead game developer.</p>
+          <p>I do a bit of everything: code, 3D, game design, and even the music when needed. And if you spot something funny that has no business being in one of my games, it's probably on purpose.</p>
+          <ul class="awards" aria-label="Award">
+            <li><b>1st prize, Interactive Multimedia</b><span>MMI Festival 2025, with <a href="xarius.html">Xarius</a>. Collected in a duck shirt, duck bucket hat and Crocs.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="contact">
+      <div class="wrap">
+        <header class="head reveal">
+          <h2>Shall we make something together?</h2>
+          <p class="lead">A game to commission, a VR arcade to equip, an article, a question, or just to say hi: write to me.</p>
+        </header>
+        <div class="actions reveal">
+          <a class="btn btn--big" href="mailto:septierjordan5@gmail.com">septierjordan5@gmail.com</a>
+          <button class="btn btn--line btn--big" type="button" data-copy="septierjordan5@gmail.com">Copy the address</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <a class="brand" href="#haut">
+        <img src="../img/logo-usine-canard.png" alt="" width="62" height="32">
+        <span>L'Usine Canard</span>
+      </a>
+      <ul class="site-footer__links">
+        <li><a href="https://www.linkedin.com/in/jordan-septier-b2b409335/" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></li>
+        <li><a href="https://store.steampowered.com/app/4908140/Dashing_Krew/" target="_blank" rel="noopener">Steam<span class="sr-only"> (opens in a new tab)</span></a></li>
+        <li><a href="https://drive.google.com/drive/folders/1a10ISqsN8Gcxg-CAN1_c1VxujOY3oi8q?usp=sharing" target="_blank" rel="noopener">Press kit<span class="sr-only"> (opens in a new tab)</span></a></li>
+      </ul>
+      <p class="site-footer__legal">© <span data-year>2026</span> L'Usine Canard · Handmade video games, in Troyes.</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged view" data-lightbox hidden>
+    <button class="lightbox__close" type="button" data-lightbox-close>Close</button>
+    <div class="lightbox__body" data-lightbox-body></div>
+  </div>
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+  <script src="../js/main.js"></script>
+</body>
+</html>

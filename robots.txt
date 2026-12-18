@@ -1,19 +1,5 @@
-# Allow all search engines to crawl the main pages
 User-agent: *
-Allow: /index.html
-Allow: /about-me.html
-Allow: /contact-me.html
-Allow: /my-games.html
-Allow: /press-media-kit.html
-Allow: /tankerz-page.html
-Allow: /whats-next.html
+Allow: /
 
-# Disallow access to unnecessary directories
-Disallow: /fonts/
-Disallow: /scripts/
-Disallow: /styles/
-Disallow: /images/
-Disallow: /translations/
-
-# Optional: Add your sitemap URL here when your site is live
-# Sitemap: https://www.yourwebsite.com/sitemap.xml
+Sitemap: https://lusinecanard.fr/sitemap.xml
+Sitemap: https://lusinecanard.fr/dashingkrew/sitemap.xml

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashing Krew · L'Usine Canard</title>
+  <meta name="description" content="Dashing Krew, a platformer on Steam (PC): a little alien heads home thanks to the wacky powers of its crew's UFOs.">
+  <meta name="theme-color" content="#141414">
+  <link rel="canonical" href="https://lusinecanard.fr/en/dashing-krew.html">
+  <link rel="alternate" hreflang="fr" href="https://lusinecanard.fr/dashing-krew.html">
+  <link rel="alternate" hreflang="en" href="https://lusinecanard.fr/en/dashing-krew.html">
+  <link rel="alternate" hreflang="x-default" href="https://lusinecanard.fr/dashing-krew.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="L'Usine Canard">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:title" content="Dashing Krew · L'Usine Canard">
+  <meta property="og:description" content="Dashing Krew, a platformer on Steam (PC): a little alien heads home thanks to the wacky powers of its crew's UFOs.">
+  <meta property="og:url" content="https://lusinecanard.fr/en/dashing-krew.html">
+  <meta property="og:image" content="https://lusinecanard.fr/img/og/dashing-krew.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","name":"Dashing Krew","url":"https://lusinecanard.fr/en/dashing-krew.html","description":"Dashing Krew, a platformer on Steam (PC): a little alien heads home thanks to the wacky powers of its crew's UFOs.","image":"https://lusinecanard.fr/img/og/dashing-krew.jpg","author":{"@type":"Person","name":"Jordan Septier","url":"https://lusinecanard.fr/","sameAs":["https://www.linkedin.com/in/jordan-septier-b2b409335/"]},"gamePlatform":["PC"],"genre":["Platformer"],"inLanguage":"en","sameAs":["https://store.steampowered.com/app/4908140/Dashing_Krew/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"L'Usine Canard","item":"https://lusinecanard.fr/en/"},{"@type":"ListItem","position":2,"name":"Games","item":"https://lusinecanard.fr/en/#jeux"},{"@type":"ListItem","position":3,"name":"Dashing Krew","item":"https://lusinecanard.fr/en/dashing-krew.html"}]}]}</script>
+  <link rel="icon" href="../img/favicon.ico">
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+  <script>(function(d){var r=d.documentElement,p={};r.classList.add('js');try{p=JSON.parse(localStorage.getItem('uc-a11y'))||{}}catch(e){}if(p.motion==='off')r.classList.add('a11y-still');if(p.contrast==='high')r.classList.add('a11y-contrast');if(p.text>1)r.classList.add('a11y-text-'+p.text);if(p.dys)r.classList.add('a11y-dys');if(p.spacing)r.classList.add('a11y-spacing')})(document);</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <canvas class="tiles" aria-hidden="true" data-tiles></canvas>
+  <a class="skip" href="#contenu">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html" aria-label="L'Usine Canard, home">
+        <img src="../img/logo-usine-canard.png" alt="" width="62" height="32">
+        <span>L'Usine Canard</span>
+      </a>
+
+      <nav class="site-nav" id="menu" aria-label="Main navigation" data-nav>
+        <div class="nav-drop" data-drop>
+          <button class="nav-drop__btn" type="button" aria-expanded="false" aria-controls="menu-jeux" data-current>Games</button>
+          <div class="nav-drop__menu" id="menu-jeux">
+            <a href="index.html#jeux">All games</a>
+            <hr>
+            <a href="busting-monsters.html">Busting Monsters</a>
+            <a href="dashing-krew.html" aria-current="page">Dashing Krew</a>
+            <a href="muve.html">MUVE</a>
+            <hr>
+            <a href="xarius.html">Xarius</a>
+            <a href="crazy-cabs.html">Crazy Cabs</a>
+            <a href="tankerz.html">Tankerz</a>
+            <a href="ducky-tales.html">Ducky Tales</a>
+            <hr>
+            <a href="space-invader-3d.html">Space Invader 3D</a>
+            <a href="haw.html">HAW</a>
+            <a href="esf4kd60fps.html">ESF4KD60FPS</a>
+          </div>
+        </div>
+        <a href="index.html#actu">News</a>
+        <a href="index.html#commandes">Commissions</a>
+        <a href="index.html#jordan">About me</a>
+        <a class="site-nav__cta" href="index.html#contact">Contact</a>
+      </nav>
+
+      <a class="lang-link" href="../dashing-krew.html" hreflang="fr" lang="fr" title="Version française">FR<span class="sr-only"> Version française</span></a>
+
+      <div class="a11y" data-a11y>
+        <button class="icon-btn" type="button" aria-expanded="false" aria-controls="a11y-panel" title="Accessibility" data-a11y-toggle>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.4" r="2.3" fill="currentColor" stroke="none"/><path d="M4.5 9.2l7.5 1.6 7.5-1.6M12 10.8v4M12 14.8l-3.6 6.4M12 14.8l3.6 6.4"/></svg>
+          <span class="sr-only">Accessibility</span>
+        </button>
+        <div class="a11y__panel" id="a11y-panel" role="group" aria-labelledby="a11y-title" hidden>
+          <p class="a11y__title" id="a11y-title">Accessibility</p>
+          <div class="a11y__set" role="group" aria-labelledby="a11y-lang">
+            <p class="a11y__name" id="a11y-lang">Language</p>
+            <div class="a11y__opts">
+              <a href="../dashing-krew.html" hreflang="fr" lang="fr">Français</a>
+              <a href="dashing-krew.html" hreflang="en" lang="en" aria-current="true">English</a>
+            </div>
+          </div>
+          <fieldset class="a11y__set">
+            <legend class="a11y__name">Animations</legend>
+            <div class="a11y__opts">
+              <label><input type="radio" name="a11y-motion" value="on"><span>Yes</span></label>
+              <label><input type="radio" name="a11y-motion" value="off"><span>No</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="a11y__set">
+            <legend class="a11y__name">Contrast</legend>
+            <div class="a11y__opts">
+              <label><input type="radio" name="a11y-contrast" value="normal"><span>Normal</span></label>
+              <label><input type="radio" name="a11y-contrast" value="high"><span>High</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="a11y__set">
+            <legend class="a11y__name">Text size</legend>
+            <div class="a11y__opts">
+              <label><input type="radio" name="a11y-text" value="1"><span><span aria-hidden="true">A</span><span class="sr-only">Normal</span></span></label>
+              <label><input type="radio" name="a11y-text" value="2"><span><span aria-hidden="true">A+</span><span class="sr-only">Large</span></span></label>
+              <label><input type="radio" name="a11y-text" value="3"><span><span aria-hidden="true">A++</span><span class="sr-only">Very large</span></span></label>
+            </div>
+          </fieldset>
+          <fieldset class="a11y__set">
+            <legend class="a11y__name">Dyslexia-friendly font</legend>
+            <div class="a11y__opts">
+              <label><input type="radio" name="a11y-dys" value="off"><span>No</span></label>
+              <label><input type="radio" name="a11y-dys" value="on"><span>Yes</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="a11y__set">
+            <legend class="a11y__name">Text spacing</legend>
+            <div class="a11y__opts">
+              <label><input type="radio" name="a11y-spacing" value="off"><span>Normal</span></label>
+              <label><input type="radio" name="a11y-spacing" value="on"><span>Wide</span></label>
+            </div>
+          </fieldset>
+          <button class="a11y__reset" type="button" data-a11y-reset>Reset everything</button>
+        </div>
+      </div>
+
+      <button class="icon-btn" type="button" aria-pressed="true" data-sound title="Tile sounds">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="cross" d="M16 9l6 6M22 9l-6 6"/></svg>
+        <span class="sr-only">Tile sounds</span>
+      </button>
+      <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="menu" data-nav-toggle>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <span class="sr-only">Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <section class="hero hero--full" id="haut">
+    <div class="stage" data-stage>
+      <video class="stage__src is-on" muted playsinline preload="auto" poster="../video/dk-trailer-poster.jpg" aria-label="Dashing Krew trailer" loop><source src="https://lusinecanard.fr/dashingkrew/video/dashing-krew-trailer.mp4" type="video/mp4"></video>
+      <canvas class="stage__fx" aria-hidden="true"></canvas>
+      <div class="stage__shade"></div>
+    </div>
+      <div class="wrap hero__inner">
+        <h1 class="hero__title hero__title--game rise"><img class="hero__logo" src="../img/dk/logo.webp" alt="Dashing Krew" width="319" height="379"></h1>
+        <ul class="labels labels--light rise" aria-label="At a glance"><li>Available on Steam</li><li>PC (Windows)</li><li>French and English</li></ul>
+        <div class="hero__row">
+          <div class="rise">
+            <p class="hero__lead">After a terrible crash, a little alien has to find the mothership, using the wacky powers of its crew's UFOs.</p>
+            <div class="actions">
+              <a class="btn btn--light" href="https://store.steampowered.com/app/4908140/Dashing_Krew/" target="_blank" rel="noopener">Buy on Steam<span class="sr-only"> (opens in a new tab)</span></a>
+              <a class="btn btn--line-light" href="https://lusinecanard.fr/dashingkrew/" target="_blank" rel="noopener">The game's website<span class="sr-only"> (opens in a new tab)</span></a>
+              <a class="btn btn--line-light" href="https://discord.gg/jjFBdRGgBC" target="_blank" rel="noopener">The Discord<span class="sr-only"> (opens in a new tab)</span></a>
+            </div>
+          </div>
+          <div class="player rise">
+            <div class="player__row">
+              <button class="ctrl ctrl--play" type="button" aria-label="Pause" title="Pause" data-stage-play>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M8.5 5v14M15.5 5v14"/><path class="play" d="M7 4.5l12 7.5-12 7.5z"/></svg>
+              </button>
+              <div class="seek" data-stage-seek role="slider" tabindex="0" aria-label="Seek through the video" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <span class="seek__track"><i></i><b></b></span>
+              </div>
+              <button class="ctrl" type="button" aria-pressed="false" aria-label="Unmute" title="Unmute" data-stage-sound>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="cross" d="M16 9l6 6M22 9l-6 6"/></svg>
+              </button>
+              <button class="ctrl" type="button" aria-label="Fullscreen" title="Fullscreen" data-stage-full>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <aside class="strip reveal" aria-labelledby="dk-site">
+          <img class="strip__logo" src="../img/dk/logo.webp" alt="" width="319" height="379">
+          <div class="strip__text">
+            <h3 id="dk-site">Dashing Krew has its own website</h3>
+            <p>Everything about the game, its crew and its level editor, in French and English.</p>
+          </div>
+          <a class="btn btn--light" href="https://lusinecanard.fr/dashingkrew/" target="_blank" rel="noopener">Visit the website<span class="sr-only"> (opens in a new tab)</span></a>
+        </aside>
+
+        <h2 class="subhead reveal">What's inside</h2>
+        <ul class="features features--4 reveal">
+          <li><h3>A handmade campaign</h3><p>Levels full of secret rooms, to cross from UFO to UFO.</p></li>
+          <li><h3>Wacky UFOs</h3><p>Bombs, bounces, teleporters and many more: each one has its own power.</p></li>
+          <li><h3>A level editor</h3><p>Complete, to build your own levels and share them online.</p></li>
+          <li><h3>Hats</h3><p>And colours, so your alien looks like no one else's.</p></li>
+        </ul>
+
+        <h2 class="subhead reveal">Screenshots</h2>
+        <div class="gallery reveal">
+          <a class="shot" href="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4908140/ff65981ede8a11fe453ad106ab5de5b19647848e/ss_ff65981ede8a11fe453ad106ab5de5b19647848e.1920x1080.jpg" data-shot><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4908140/ff65981ede8a11fe453ad106ab5de5b19647848e/ss_ff65981ede8a11fe453ad106ab5de5b19647848e.1920x1080.jpg" alt="Dashing Krew, screenshot 1" loading="lazy"></a>
+          <a class="shot" href="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4908140/e44fad60329066021a514a3c2883870890a5a2ce/ss_e44fad60329066021a514a3c2883870890a5a2ce.1920x1080.jpg" data-shot><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4908140/e44fad60329066021a514a3c2883870890a5a2ce/ss_e44fad60329066021a514a3c2883870890a5a2ce.600x338.jpg" alt="Dashing Krew, screenshot 2" loading="lazy"></a>
+          <a class="shot" href="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4908140/da20bd84a2842970d2f7a8c53b87a8ea81e026d6/ss_da20bd84a2842970d2f7a8c53b87a8ea81e026d6.1920x1080.jpg" data-shot><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4908140/da20bd84a2842970d2f7a8c53b87a8ea81e026d6/ss_da20bd84a2842970d2f7a8c53b87a8ea81e026d6.600x338.jpg" alt="Dashing Krew, screenshot 3" loading="lazy"></a>
+          <a class="shot" href="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4908140/632db0d0d157325a27c9de50b59a2e73af9af277/ss_632db0d0d157325a27c9de50b59a2e73af9af277.1920x1080.jpg" data-shot><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4908140/632db0d0d157325a27c9de50b59a2e73af9af277/ss_632db0d0d157325a27c9de50b59a2e73af9af277.600x338.jpg" alt="Dashing Krew, screenshot 4" loading="lazy"></a>
+          <a class="shot" href="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4908140/ec21dd91097b10199b3e3659100f9ad33e1ac1cd/ss_ec21dd91097b10199b3e3659100f9ad33e1ac1cd.1920x1080.jpg" data-shot><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4908140/ec21dd91097b10199b3e3659100f9ad33e1ac1cd/ss_ec21dd91097b10199b3e3659100f9ad33e1ac1cd.600x338.jpg" alt="Dashing Krew, screenshot 5" loading="lazy"></a>
+        </div>
+        <p class="note">Keyboard, mouse or controller · Music: Lauren Lamoureux · <a href="https://discord.gg/jjFBdRGgBC" target="_blank" rel="noopener">The Discord<span class="sr-only"> (opens in a new tab)</span></a></p>
+
+        <h2 class="subhead reveal">The latest</h2>
+        <ol class="log reveal">
+          <li>
+            <time datetime="2026-10-03">October 3, 2026</time>
+            <div><h3>Update 1.1.0</h3><p>Resizing comes to the level editor: any UFO, smaller or up to four times bigger.</p></div>
+          </li>
+          <li>
+            <time datetime="2026-09-18">September 18, 2026</time>
+            <div><h3>Out on Steam</h3><p>After more than two years of work, my first game on Steam.</p></div>
+          </li>
+        </ol>
+
+        <h2 class="subhead reveal" id="autres">Other games</h2>
+        <ul class="games">
+          <li class="game reveal">
+            <a href="busting-monsters.html">
+              <div class="game__pic"><img src="../img/cards/busting-monsters.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h3>Busting Monsters</h3>
+              <p>A co-op tower defense game in virtual reality.</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="muve.html">
+              <div class="game__pic"><img src="../img/cards/muve.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h3>MUVE</h3>
+              <p>A motor skills game for kids, where the body is the controller. Co-founded with Théo Armaghan.</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="xarius.html">
+              <div class="game__pic"><img src="../img/cards/xarius.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h3>Xarius</h3>
+              <p>A space race with friends. 1st prize at the MMI Festival 2025.</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="crazy-cabs.html">
+              <div class="game__pic"><img src="../img/cards/crazy-cabs.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h3>Crazy Cabs</h3>
+              <p>Run over students with your taxis, your phone is the controller!</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="tankerz.html">
+              <div class="game__pic"><img src="../img/cards/tankerz.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h3>Tankerz</h3>
+              <p>An arcade game where you're a tank.</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="ducky-tales.html">
+              <div class="game__pic"><img src="../img/cards/ducky-tales.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h3>Ducky Tales</h3>
+              <p>The little rubber duck that started the factory.</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="space-invader-3d.html">
+              <div class="game__pic"><img src="../img/cards/space-invader-3d.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h3>Space Invader 3D</h3>
+              <p>Made in Python, without Pygame, on a homemade 3D engine.</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="haw.html">
+              <div class="game__pic"><img src="../img/cards/haw.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h3>HAW</h3>
+              <p>A war of household appliances where you have to push everyone off!</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="esf4kd60fps.html">
+              <div class="game__pic"><img src="../img/cards/esf4kd60fps.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h3>ESF4KD60FPS</h3>
+              <p>A snowball fight on an arcade cabinet!</p>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <a class="brand" href="index.html">
+        <img src="../img/logo-usine-canard.png" alt="" width="62" height="32">
+        <span>L'Usine Canard</span>
+      </a>
+      <ul class="site-footer__links">
+        <li><a href="https://www.linkedin.com/in/jordan-septier-b2b409335/" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></li>
+        <li><a href="https://store.steampowered.com/app/4908140/Dashing_Krew/" target="_blank" rel="noopener">Steam<span class="sr-only"> (opens in a new tab)</span></a></li>
+        <li><a href="https://drive.google.com/drive/folders/1a10ISqsN8Gcxg-CAN1_c1VxujOY3oi8q?usp=sharing" target="_blank" rel="noopener">Press kit<span class="sr-only"> (opens in a new tab)</span></a></li>
+      </ul>
+      <p class="site-footer__legal">© <span data-year>2026</span> L'Usine Canard · Handmade video games, in Troyes.</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged view" data-lightbox hidden>
+    <button class="lightbox__close" type="button" data-lightbox-close>Close</button>
+    <div class="lightbox__body" data-lightbox-body></div>
+  </div>
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+  <script src="../js/main.js"></script>
+</body>
+</html>

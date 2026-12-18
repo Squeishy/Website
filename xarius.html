@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xarius · L'Usine Canard</title>
+  <meta name="description" content="Xarius, une course spatiale à défier entre amis, sur borne d'arcade et PC. 1er prix Multimédia interactif au Festival MMI 2025.">
+  <meta name="theme-color" content="#141414">
+  <link rel="canonical" href="https://lusinecanard.fr/xarius.html">
+  <link rel="alternate" hreflang="fr" href="https://lusinecanard.fr/xarius.html">
+  <link rel="alternate" hreflang="en" href="https://lusinecanard.fr/en/xarius.html">
+  <link rel="alternate" hreflang="x-default" href="https://lusinecanard.fr/xarius.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="L'Usine Canard">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="Xarius · L'Usine Canard">
+  <meta property="og:description" content="Xarius, une course spatiale à défier entre amis, sur borne d'arcade et PC. 1er prix Multimédia interactif au Festival MMI 2025.">
+  <meta property="og:url" content="https://lusinecanard.fr/xarius.html">
+  <meta property="og:image" content="https://lusinecanard.fr/img/og/xarius.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","name":"Xarius","url":"https://lusinecanard.fr/xarius.html","description":"Xarius, une course spatiale à défier entre amis, sur borne d'arcade et PC. 1er prix Multimédia interactif au Festival MMI 2025.","image":"https://lusinecanard.fr/img/og/xarius.jpg","author":{"@type":"Person","name":"Jordan Septier","url":"https://lusinecanard.fr/","sameAs":["https://www.linkedin.com/in/jordan-septier-b2b409335/"]},"gamePlatform":["Arcade cabinet","PC"],"genre":["Racing"],"inLanguage":"fr"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"L'Usine Canard","item":"https://lusinecanard.fr/"},{"@type":"ListItem","position":2,"name":"Jeux","item":"https://lusinecanard.fr/#jeux"},{"@type":"ListItem","position":3,"name":"Xarius","item":"https://lusinecanard.fr/xarius.html"}]}]}</script>
+  <link rel="icon" href="img/favicon.ico">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <script>(function(d){var r=d.documentElement,p={};r.classList.add('js');try{p=JSON.parse(localStorage.getItem('uc-a11y'))||{}}catch(e){}if(p.motion==='off')r.classList.add('a11y-still');if(p.contrast==='high')r.classList.add('a11y-contrast');if(p.text>1)r.classList.add('a11y-text-'+p.text);if(p.dys)r.classList.add('a11y-dys');if(p.spacing)r.classList.add('a11y-spacing')})(document);</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas class="tiles" aria-hidden="true" data-tiles></canvas>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html" aria-label="L'Usine Canard, accueil">
+        <img src="img/logo-usine-canard.png" alt="" width="62" height="32">
+        <span>L'Usine Canard</span>
+      </a>
+
+      <nav class="site-nav" id="menu" aria-label="Navigation principale" data-nav>
+        <div class="nav-drop" data-drop>
+          <button class="nav-drop__btn" type="button" aria-expanded="false" aria-controls="menu-jeux" data-current>Jeux</button>
+          <div class="nav-drop__menu" id="menu-jeux">
+            <a href="index.html#jeux">Tous les jeux</a>
+            <hr>
+            <a href="busting-monsters.html">Busting Monsters</a>
+            <a href="dashing-krew.html">Dashing Krew</a>
+            <a href="muve.html">MUVE</a>
+            <hr>
+            <a href="xarius.html" aria-current="page">Xarius</a>
+            <a href="crazy-cabs.html">Crazy Cabs</a>
+            <a href="tankerz.html">Tankerz</a>
+            <a href="ducky-tales.html">Ducky Tales</a>
+            <hr>
+            <a href="space-invader-3d.html">Space Invader 3D</a>
+            <a href="haw.html">HAW</a>
+            <a href="esf4kd60fps.html">ESF4KD60FPS</a>
+          </div>
+        </div>
+        <a href="index.html#actu">Actu</a>
+        <a href="index.html#commandes">Commandes</a>
+        <a href="index.html#jordan">Qui suis-je</a>
+        <a class="site-nav__cta" href="index.html#contact">Contact</a>
+      </nav>
+
+      <a class="lang-link" href="en/xarius.html" hreflang="en" lang="en" title="English version">EN<span class="sr-only"> English version</span></a>
+
+      <div class="a11y" data-a11y>
+        <button class="icon-btn" type="button" aria-expanded="false" aria-controls="a11y-panel" title="Accessibilité" data-a11y-toggle>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.4" r="2.3" fill="currentColor" stroke="none"/><path d="M4.5 9.2l7.5 1.6 7.5-1.6M12 10.8v4M12 14.8l-3.6 6.4M12 14.8l3.6 6.4"/></svg>
+          <span class="sr-only">Accessibilité</span>
+        </button>
+        <div class="a11y__panel" id="a11y-panel" role="group" aria-labelledby="a11y-title" hidden>
+          <p class="a11y__title" id="a11y-title">Accessibilité</p>
+          <div class="a11y__set" role="group" aria-labelledby="a11y-lang">
+            <p class="a11y__name" id="a11y-lang">Langue</p>
+            <div class="a11y__opts">
+              <a href="xarius.html" hreflang="fr" lang="fr" aria-current="true">Français</a>
+              <a href="en/xarius.html" hreflang="en" lang="en">English</a>
+            </div>
+          </div>
+          <fieldset class="a11y__set">
+            <legend class="a11y__name">Animations</legend>
+            <div class="a11y__opts">
+              <label><input type="radio" name="a11y-motion" value="on"><span>Oui</span></label>
+              <label><input type="radio" name="a11y-motion" value="off"><span>Non</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="a11y__set">
+            <legend class="a11y__name">Contraste</legend>
+            <div class="a11y__opts">
+              <label><input type="radio" name="a11y-contrast" value="normal"><span>Normal</span></label>
+              <label><input type="radio" name="a11y-contrast" value="high"><span>Renforcé</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="a11y__set">
+            <legend class="a11y__name">Taille du texte</legend>
+            <div class="a11y__opts">
+              <label><input type="radio" name="a11y-text" value="1"><span><span aria-hidden="true">A</span><span class="sr-only">Normale</span></span></label>
+              <label><input type="radio" name="a11y-text" value="2"><span><span aria-hidden="true">A+</span><span class="sr-only">Grande</span></span></label>
+              <label><input type="radio" name="a11y-text" value="3"><span><span aria-hidden="true">A++</span><span class="sr-only">Très grande</span></span></label>
+            </div>
+          </fieldset>
+          <fieldset class="a11y__set">
+            <legend class="a11y__name">Police pour la dyslexie</legend>
+            <div class="a11y__opts">
+              <label><input type="radio" name="a11y-dys" value="off"><span>Non</span></label>
+              <label><input type="radio" name="a11y-dys" value="on"><span>Oui</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="a11y__set">
+            <legend class="a11y__name">Espacement du texte</legend>
+            <div class="a11y__opts">
+              <label><input type="radio" name="a11y-spacing" value="off"><span>Normal</span></label>
+              <label><input type="radio" name="a11y-spacing" value="on"><span>Large</span></label>
+            </div>
+          </fieldset>
+          <button class="a11y__reset" type="button" data-a11y-reset>Tout remettre par défaut</button>
+        </div>
+      </div>
+
+      <button class="icon-btn" type="button" aria-pressed="true" data-sound title="Son des cases">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="cross" d="M16 9l6 6M22 9l-6 6"/></svg>
+        <span class="sr-only">Son des cases</span>
+      </button>
+      <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="menu" data-nav-toggle>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <span class="sr-only">Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <section class="hero hero--split" id="haut">
+      <div class="wrap hero__inner">
+        <div>
+          <h1 class="hero__title hero__title--game rise">Xarius</h1>
+          <ul class="labels rise" aria-label="En bref"><li>Borne d'arcade</li><li>PC</li><li>1 à 4 joueurs</li><li>1er prix · Festival MMI 2025</li></ul>
+          <p class="hero__lead rise">Une course spatiale endiablée, à défier entre amis. Premier prix Multimédia interactif au Festival MMI 2025, récupéré en chemise canard, bob canard et Crocs.</p>
+          <div class="actions rise"><a class="btn" href="#jouer">Jouer</a></div>
+        </div>
+      <div class="slider rise" data-slider role="region" aria-roledescription="carrousel" aria-label="Images du jeu" style="--ratio: 1.8367">
+        <ul class="slider__track">
+          <li class="slider__slide"><img src="img/games/xarius-2.webp" alt="Un vaisseau file entre des anneaux près d'une planète"></li>
+          <li class="slider__slide"><img src="img/games/xarius-3.webp" alt="" loading="lazy"></li>
+          <li class="slider__slide"><img src="img/games/xarius-4.webp" alt="" loading="lazy"></li>
+          <li class="slider__slide"><img src="img/games/xarius-5.webp" alt="" loading="lazy"></li>
+          <li class="slider__slide"><img src="img/games/xarius-6.webp" alt="" loading="lazy"></li>
+        </ul>
+        <div class="slider__dots" role="group" aria-label="Choisir une image">
+          <button type="button" aria-label="Image 1 sur 5" aria-current="true"></button>
+          <button type="button" aria-label="Image 2 sur 5"></button>
+          <button type="button" aria-label="Image 3 sur 5"></button>
+          <button type="button" aria-label="Image 4 sur 5"></button>
+          <button type="button" aria-label="Image 5 sur 5"></button>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="play" id="jouer" data-play>
+          <img class="play__bg" src="img/old/xarius-thumbnail.webp" alt="" loading="lazy" style="object-position: 50% 78%">
+          <button class="play__start" type="button" data-src="https://squeishy.github.io/XariusWebGame/">
+            <img src="img/old/xarius-title.webp" alt="Xarius">
+            <span>Lancer le jeu</span>
+          </button>
+          <button class="btn play__full" type="button" data-fullscreen>Plein écran</button>
+        </div>
+        <p class="play__phone">Ce jeu se joue sur un ordinateur, au clavier.</p>
+        <p class="note">Le jeu se charge ici même. Cliquez dedans pour qu'il réponde au clavier.</p>
+
+        <h2 class="subhead reveal" id="autres">Les autres jeux</h2>
+        <ul class="games">
+          <li class="game reveal">
+            <a href="busting-monsters.html">
+              <div class="game__pic"><img src="img/cards/busting-monsters.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h3>Busting Monsters</h3>
+              <p>Un tower defense coopératif en réalité virtuelle.</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="dashing-krew.html">
+              <div class="game__pic"><img src="img/cards/dashing-krew.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h3>Dashing Krew</h3>
+              <p>De la plateforme et des OVNIs loufoques. Sur Steam.</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="muve.html">
+              <div class="game__pic"><img src="img/cards/muve.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h3>MUVE</h3>
+              <p>Un jeu de motricité pour les enfants, où le corps sert de manette. Cofondé avec Théo Armaghan.</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="crazy-cabs.html">
+              <div class="game__pic"><img src="img/cards/crazy-cabs.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h3>Crazy Cabs</h3>
+              <p>Roulez sur les étudiants avec vos taxis, votre téléphone, c'est la manette&nbsp;!</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="tankerz.html">
+              <div class="game__pic"><img src="img/cards/tankerz.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h3>Tankerz</h3>
+              <p>Un jeu d'arcade où l'on est un tank.</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="ducky-tales.html">
+              <div class="game__pic"><img src="img/cards/ducky-tales.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h3>Ducky Tales</h3>
+              <p>Le petit canard en plastique qui a lancé l'usine.</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="space-invader-3d.html">
+              <div class="game__pic"><img src="img/cards/space-invader-3d.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h3>Space Invader 3D</h3>
+              <p>Fait en Python, sans Pygame, sur un moteur 3D fait maison.</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="haw.html">
+              <div class="game__pic"><img src="img/cards/haw.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h3>HAW</h3>
+              <p>Une guerre d'électroménager où il faut pousser tout le monde&nbsp;!</p>
+            </a>
+          </li>
+          <li class="game reveal">
+            <a href="esf4kd60fps.html">
+              <div class="game__pic"><img src="img/cards/esf4kd60fps.webp" alt="" width="480" height="480" loading="lazy"></div>
+              <h3>ESF4KD60FPS</h3>
+              <p>Une bataille de boules de neige sur borne d'arcade&nbsp;!</p>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo-usine-canard.png" alt="" width="62" height="32">
+        <span>L'Usine Canard</span>
+      </a>
+      <ul class="site-footer__links">
+        <li><a href="https://www.linkedin.com/in/jordan-septier-b2b409335/" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (nouvel onglet)</span></a></li>
+        <li><a href="https://store.steampowered.com/app/4908140/Dashing_Krew/" target="_blank" rel="noopener">Steam<span class="sr-only"> (nouvel onglet)</span></a></li>
+        <li><a href="https://drive.google.com/drive/folders/1a10ISqsN8Gcxg-CAN1_c1VxujOY3oi8q?usp=sharing" target="_blank" rel="noopener">Kit presse<span class="sr-only"> (nouvel onglet)</span></a></li>
+      </ul>
+      <p class="site-footer__legal">© <span data-year>2026</span> L'Usine Canard · Des jeux vidéo faits à la main, à Troyes.</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Agrandissement" data-lightbox hidden>
+    <button class="lightbox__close" type="button" data-lightbox-close>Fermer</button>
+    <div class="lightbox__body" data-lightbox-body></div>
+  </div>
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
