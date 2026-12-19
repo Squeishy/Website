@@ -23,8 +23,10 @@ LINKEDIN = "https://www.linkedin.com/in/jordan-septier-b2b409335/"
 PRESS = "https://drive.google.com/drive/folders/1a10ISqsN8Gcxg-CAN1_c1VxujOY3oi8q?usp=sharing"
 DK_SITE = "https://lusinecanard.fr/dashingkrew/fr/"
 DK_SITE_EN = "https://lusinecanard.fr/dashingkrew/"
-DK_TRAILER = "https://lusinecanard.fr/dashingkrew/video/dashing-krew-trailer.mp4"
-BM_TRAILER = "video/bm-trailer.mp4"
+BM_TRAILER = "video/bm-trailer.mp4"     # the real trailer, behind the news card's play button
+# The heroes' videos: gameplay with no text on it
+BM_VIDEO = "video/bm-hero.mp4"
+DK_VIDEO = "video/dk-hero.mp4"
 MUVE_VIDEO = "video/muve-hero.mp4"
 
 # The screenshots of the Steam page (served by Steam itself)
@@ -433,9 +435,9 @@ index = head(
 
     <section class="hero hero--full" id="haut">
 {stage([
-    video(BM_TRAILER, "video/bm-trailer-poster.jpg", "Bande-annonce de Busting Monsters", first=True,
+    video(BM_VIDEO, "video/bm-hero-poster.webp", "Busting Monsters en jeu", first=True,
           name="Busting Monsters", href="busting-monsters.html"),
-    video(DK_TRAILER, "video/dk-trailer-poster.jpg", "Bande-annonce de Dashing Krew",
+    video(DK_VIDEO, "video/dk-hero-poster.webp", "Dashing Krew en jeu",
           name="Dashing Krew", href="dashing-krew.html"),
     video(MUVE_VIDEO, "video/muve-hero-poster.webp", "Les mini-jeux de MUVE, joués avec le corps", audio=False,
           name="MUVE", href="muve.html", more="Voir MUVE"),
@@ -649,7 +651,7 @@ game_page(
     "Dashing Krew · L'Usine Canard",
     "Dashing Krew, un jeu de plateforme sur Steam (PC) : un petit alien rentre chez lui grâce aux pouvoirs loufoques des OVNIs de son équipage.",
     full_hero(
-        [video(DK_TRAILER, "video/dk-trailer-poster.jpg", "Bande-annonce de Dashing Krew", first=True, loop=True)],
+        [video(DK_VIDEO, "video/dk-hero-poster.webp", "Dashing Krew en jeu", first=True, loop=True)],
         '<img class="hero__logo" src="img/dk/logo.webp" alt="Dashing Krew" width="319" height="379">',
         labels(["Disponible sur Steam", "PC (Windows)", "Français et anglais"]),
         "Après un terrible crash, un petit alien doit retrouver le vaisseau-mère en utilisant les pouvoirs loufoques des OVNIs de son équipage.",
@@ -700,7 +702,7 @@ game_page(
     "Busting Monsters · L'Usine Canard",
     "Busting Monsters, un tower defense coopératif en réalité virtuelle, de 1 à 4 joueurs, sur Meta Quest, PC VR et PC.",
     full_hero(
-        [video(BM_TRAILER, "video/bm-trailer-poster.jpg", "Bande-annonce de Busting Monsters", first=True, loop=True)],
+        [video(BM_VIDEO, "video/bm-hero-poster.webp", "Busting Monsters en jeu", first=True, loop=True)],
         "Busting Monsters",
         labels(["En développement", "Meta Quest", "PC VR", "PC", "1 à 4 joueurs"]),
         "Un tower defense coopératif en réalité virtuelle. Chacun perché sur sa tour, une arme à la main, toute l'équipe défend la tour centrale contre des vagues de monstres de plus en plus absurdes. Casques et PC jouent ensemble.",
